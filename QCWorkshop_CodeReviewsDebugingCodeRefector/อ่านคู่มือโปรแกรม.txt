@@ -1,0 +1,5 @@
+1. คลิกโปรแกรม Naive.exe
+2. เลือกโปรแกรม (Choose Program) Commission
+4. คลิก Create/Run Test Case 
+5. enter input และบันทึกผลทดสอบว่า Pass หรือ Fail 
+6. บันทึกผลการทดสอบทั้งหมดลงไฟล์ TestResultRecord_Commission.xlsx
