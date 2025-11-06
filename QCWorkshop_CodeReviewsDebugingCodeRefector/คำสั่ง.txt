@@ -1,0 +1,5 @@
+1. ระบุค่าตัวแปรของ BVA ใน Sheet ชื่อ TestDataCommission 
+2. Run Program ตาม Test Case พร้อมระบุ Actual Output Commission ที่ได้จาก Program
+และ Result ได้แก่ Pass/Fail ใน Sheet ชื่อ Test Data Commission 
+3. ใช้ AUT เพื่อ Reviews Code / Inspection Program Commission โดยระบุหมายเลขบรรทัดที่ไม่ถูกต้องตาม Req. 
+พร้อมทั้งเขียน Note ว่าทำไมถึงผิดพลาด รวมถึงหาสาเหตุ เพื่อเตรียม Debuging & CodeRefector ต่อไป

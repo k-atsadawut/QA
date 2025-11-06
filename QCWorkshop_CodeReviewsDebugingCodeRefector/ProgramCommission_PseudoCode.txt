@@ -1,0 +1,51 @@
+1.	Program Commission (INPUT, OUTPUT)
+2.	Dim locks, stocks, stocks As Integer
+3.	Dim lockPrice, stockPrice, barrelPrice As Real  
+4.	Dim totalLocks, totalStocks, totalBarrels As Integer
+5.	Dim lockSales, stockSales, barrelSales As Real 
+6.	Dim sales, commisstion As Real 
+7.	lockPrice = 45.0
+8.	stockPrice = 30.0 
+9.	stocksPrice = 25.0
+10.	totalLocks = 0
+11.	totalStocks = 0
+12.	totalBarrels = 0
+13.	Input (locks)
+14.	While Not (locks = -1)    ‘loop condition uses -1 to indicate end of data
+15.	Input (stocks, barrels)
+16.	totalLocks = totalLocks + locks
+17.	totalStocks = totalStocks + stocks
+18.	totalBarrels = totalBarrels + barrels 
+19.	Input (locks)
+20.	EndWhile
+21.	Output (“Locks sold:  ”, totalLocks)
+22.	Output (“Socks sold:  ”, totalStocks)
+23.	Output (“Barrels sold:  ”, totalBarells)
+24.	lockSales = lockPrice * totalLocks
+25.	stockSales = stockPrice * totalStocks
+26.	barrelSales = barrelPrice * totalBarrels 
+27.	sale = lockSales + stockSales + barrelSales
+28.	Output (“Total sales:  ”, sales)
+29.	If (sales >= 1800.0)
+30.	Then 
+31.	commission = 0.10 * 1000.0
+32.	commission = commission + 0.15 * 800.0
+33.	commission = commission + 0.20 * (sales – 1800.0)
+
+34.	Else If (sales >= 1000.0) 
+35.	Then
+36.	commission = 0.10 * 1000.0
+37.	commission = commission + 0.15 * (sales – 1000.0)
+38.	Else
+39.	commission = commission + 0.10 * sales 
+40.	EndIf
+41.	EndIf
+42.	Output (“Commission is $” , commission)
+43.	End Commission
+
+//*********Req.***********
+             //**โปรแกรม Commission มีตัวแปร 3 ตัว ได้แก่ locks, Stock และ Barel ซึ่งเป็นข้อมูลของพนักงานขายแต่ละคน โดยตัวเลขยอดขายคำนวณจาก ยอดขาย (sales) = $45 * lock + $30 * Stocks + $25 * Barels ค่าคอมมิชชั่นคือ 10% ของ $1,000 แรกบวก 15% จาก $800 ต่อไปและบวกอีก 20% ของยอดที่เกิน $1800 ซึ่งโปรแกรมรับค่าเป็นตัวเลขดังนี้
+            //**1<=locks<=70
+            //**1<=stocks<=80 
+            //**1<=barrels<=90
+

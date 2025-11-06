@@ -1,0 +1,51 @@
+Program Commission (INPUT, OUTPUT)
+Dim locks, stocks, stocks As Integer
+Dim lockPrice, stockPrice, barrelPrice As Real  
+Dim totalLocks, totalStocks, totalBarrels As Integer
+Dim lockSales, stockSales, barrelSales As Real 
+Dim sales, commisstion As Real 
+lockPrice = 45.0
+stockPrice = 30.0 
+stocksPrice = 25.0
+totalLocks = 0
+totalStocks = 0
+totalBarrels = 0
+Input (locks)
+While Not (locks = -1)    ‘loop condition uses -1 to indicate end of data
+Input (stocks, barrels)
+totalLocks = totalLocks + locks
+totalStocks = totalStocks + stocks
+totalBarrels = totalBarrels + barrels 
+Input (locks)
+EndWhile
+Output (“Locks sold:  ”, totalLocks)
+Output (“Socks sold:  ”, totalStocks)
+Output (“Barrels sold:  ”, totalBarells)
+lockSales = lockPrice * totalLocks
+stockSales = stockPrice * totalStocks
+26.	barrelSales = barrelPrice * totalBarrels 
+27.	sale = lockSales + stockSales + barrelSales
+28.	Output (“Total sales:  ”, sales)
+29.	If (sales >= 1800.0)
+30.	Then 
+31.	commission = 0.10 * 1000.0
+32.	commission = commission + 0.15 * 800.0
+33.	commission = commission + 0.20 * (sales – 1800.0)
+
+Else If (sales >= 1000.0) 
+Then
+commission = 0.10 * 1000.0
+commission = commission + 0.15 * (sales – 1000.0)
+Else
+	commission = commission + 0.10 * sales 
+	EndIf
+	EndIf
+	Output (“Commission is $” , commission)
+	End Commission
+
+//*********Req.***********
+             //**โปรแกรม Commission มีตัวแปร 3 ตัว ได้แก่ locks, Stock และ Barel ซึ่งเป็นข้อมูลของพนักงานขายแต่ละคน โดยตัวเลขยอดขายคำนวณจาก ยอดขาย (sales) = $45 * lock + $30 * Stocks + $25 * Barels ค่าคอมมิชชั่นคือ 10% ของ $1,000 แรกบวก 15% จาก $800 ต่อไปและบวกอีก 20% ของยอดที่เกิน $1800 ซึ่งโปรแกรมรับค่าเป็นตัวเลขดังนี้
+            //**1<=locks<=70
+            //**1<=stocks<=80 
+            //**1<=barrels<=90
+
